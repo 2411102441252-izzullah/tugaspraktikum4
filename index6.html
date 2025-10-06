@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Latihan Gabungan</title>
+
+    <style type="text/css">
+        /* Latihan 3 Styles */
+        body {
+            background: url(anggrek-hitam.jpg) no-repeat;
+            font-family: Georgia;
+        }
+
+        h1 {
+            background-color: purple;
+            text-align: center;
+            color: white;
+        }
+
+        h2 {
+            color: red;
+            font-size: 25px;
+        }
+
+        p {
+            margin-left: 50px;
+            color: rgb(255, 251, 0); /* Kuning */
+            font-size: 24px;
+        }
+
+        /* Latihan 4 Styles: Selektor ID dan Class */
+        #atas {
+            background-color: red;
+            color: white;
+            font-size: 50px;
+            text-align: center;
+        }
+        
+        /* h1 sudah didefinisikan di atas, hanya menambah warna */
+        h1.desc { 
+            color: black;
+        }
+        
+        .isi {
+            font-family: arial;
+            font-size: 30px;
+            color: blue;
+        }
+
+        /* Latihan 5 Styles: Style untuk div (Internal) */
+        /* Catatan: Ini akan menimpa style div lain yang tidak spesifik */
+        .div-latihan5 {
+            font-family: sans-serif;
+            color: #0000FF; /* Biru */
+            background-color: #FFFF00; /* Kuning */
+            font-size: 36px;
+            text-align: center;
+            width: 800px;
+        }
+        
+        /* Latihan 6 Styles: Float dan Border, dengan perbaikan ukuran gambar */
+        .floatnone{float:none;}
+        .floatleft{float:left;}
+        .floatright{float:right;}
+        .border{width:650px; height:366px; border:2px solid #C33809;}
+        /* Perbaikan: Ukuran gambar dibuat kecil (300px) */
+        img{width:300px; box-shadow:0 0 6px #666; border-radius:5px; margin-left:5px; margin-right: 5px;}
+    </style>
+</head>
+<body>
+
+    <h1>TANAMAN HIAS BUNGA</h1>
+    <h2>ANGGREK</h2>
+    <p>Suku anggrek-anggrekan atau Orchidaceae merupakan satu suku tumbuhan berbunga dengan anggota jenis terbanyak. Jenis-jenisnya tersebar luas dari daerah tropika basah hingga wilayah sirkumpolar, meskipun sebagian besar anggotanya ditemukan di daerah tropika.</p>
+    
+    <hr>
+    
+    <div id="atas">Toko Onlineku</div>
+    <h1 class="desc">Deskripsi:</h1>
+    <div class="isi">
+        Toko online ini menjual barang-barang elektronik baru dan bekas dengan harga yang terjangkau.
+    </div>
+    
+    <hr>
+    
+    <div class="div-latihan5">
+        <p>Ini Contoh Penggunaan DIV</p>
+    </div>
+    
+    <span style="font-family:serif; color:#FF0000; font-size:24px">
+        Ini Contoh dalam Span dengan warna merah
+    </span>
+
+    <hr>
+
+    <div class="floatnone border">
+        <h3>Float None CSS</h3>
+        <img class="floatnone" src="honda hrv.png"/>
+        Konten yang ingin di isi
+    </div>
+
+    <div class="floatleft border">
+        <h3>Float Left CSS</h3>
+        <img class="floatleft" src=".jpeg"/>
+        Konten yang ingin di isi
+    </div>
+
+    <div class="floatright border">
+        <h3>Float Right CSS</h3>
+        <img class="floatright" src="motor pcx.png"/>z
+        Konten yang ingin di isi
+    </div>
+
+</body>
+</html>

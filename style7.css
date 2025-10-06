@@ -1,0 +1,80 @@
+/* Style untuk wrapper - memastikan menu berada di tengah halaman */
+#wrapper {
+    width: 600px;
+    margin: 20px auto;
+}
+
+/* Style awal menu: menghilangkan list style, mengatur font, dan margin/padding */
+#menu ul {
+    font-family: Arial, Verdana, sans-serif;
+    font-size: 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none; /* Hilangkan bullet point */
+    background: #333; /* Background menu utama (Hitam gelap) */
+    text-align: left;
+    height: 30px; /* Tinggi menu utama */
+}
+
+/* Membuat item menu horizontal */
+#menu ul li {
+    display: block;
+    position: relative; /* Penting untuk penempatan submenu absolute */
+    float: left; /* Membuat menu berjejer ke samping */
+}
+
+/* Style untuk link (teks menu) */
+#menu ul li a {
+    display: block;
+    padding: 8px 15px; /* Sesuaikan padding agar rata dengan tinggi 30px */
+    text-decoration: none;
+    color: white;
+    background: #333; /* Background link agar item menu terlihat penuh */
+}
+
+/* Style untuk link saat di-hover (menu utama) */
+#menu ul li a:hover {
+    background: #555; /* Warna agak terang saat di-hover */
+}
+
+/* Submenu (ul di dalam li) - Awalnya disembunyikan */
+#menu ul ul {
+    display: none; /* Sembunyikan submenu secara default */
+    position: absolute;
+    top: 100%; /* Posisikan tepat di bawah menu utama */
+    background: #444; /* Background submenu */
+    width: 150px; /* Lebar submenu */
+    z-index: 1000; /* Pastikan submenu berada di atas konten lain */
+    border: 1px solid #555;
+    height: auto; /* Biarkan tinggi menyesuaikan konten */
+}
+
+/* Tampilkan Submenu saat menu utama di-hover */
+#menu ul li:hover > ul {
+    display: block;
+}
+
+/* Style untuk item submenu (li) */
+#menu ul ul li {
+    float: none; /* Kembalikan ke susunan vertikal */
+    margin: 0;
+    padding: 0;
+    font-size: 13px;
+    width: 100%; /* Agar memenuhi lebar 150px submenu */
+}
+
+/* Style untuk link submenu */
+#menu ul ul li a {
+    padding: 5px 10px;
+    background: #444; /* Background item submenu */
+}
+
+/* Style untuk link submenu saat di-hover */
+#menu ul ul li a:hover {
+    background: #666; /* Warna saat item submenu di-hover */
+}
+
+/* Perbaikan untuk link submenu (untuk membuat border atas submenu yang rapi) */
+#menu ul ul li:first-child a {
+    border-top: none; 
+}
